@@ -15,7 +15,9 @@ ArcGIS for Power BI is included with Power BI and does not need to be added or i
 * **Standard user access**: provides basic functionality, such as spatial analysis and map visualisation capabilities within Power BI, including access to ArcGIS content and demographic layers.
 * **Access with an ArcGIS account**: access to advanced features and content from ArcGIS and your organisation. This includes access to proprietary datasets specific to your organisation (such as asset locations or customer demographics), specialised spatial analysis tools, and additional mapping functionalities not available to standard users. Moreover, users can leverage ArcGIS's extensive library of maps, layers, and basemaps to create more customised and visually appealing visualisations.
 
+### Standard User Access
 
+### Access with an ArcGIS Account
 
 
 
