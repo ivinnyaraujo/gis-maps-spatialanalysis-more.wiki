@@ -1,1 +1,29 @@
+In this guide, I'll walk you through the process of merging the analytical strength of ArcGIS with the data processing and visualisation capabilities of Power BI, forming a robust solution for deeper insights. This resource aims to equip you with the fundamental knowledge and skills necessary to integrate ArcGIS for Power BI into your workflows seamlessly. By doing so, you'll unlock the complete potential of spatial analysis, empowering you to make more informed decisions.
+
+## Advantages of Integrating ArcGIS and Power BI
+
 Combining the spatial analysis prowess of ArcGIS with the robust data analysis capabilities of Power BI yields a comprehensive analytical solution, leveraging both spatial and non-spatial data to unlock deeper insights. By integrating these two platforms, users can harness the full potential of geographic information systems (GIS) alongside advanced tabular data processing, visualisation, and big data handling. This integration enables seamless exploration, analysis, and visualization of complex datasets, empowering users to derive actionable insights from both spatial and non-spatial dimensions of their data.
+
+Spatial analysis enriches decision-making by visually mapping relevant locations, uncovering relationships, and identifying patterns, thereby facilitating informed actions. By leveraging spatial qualities in data analysis, you can pinpoint locations in relation to critical variables and overlay demographic layers like income, population, or weather—available for free with ArcGIS. Accurate mapping ensures precise spatial analysis, instilling confidence in decision-making processes. For instance, in water operations, spatial insights can aid in identifying areas prone to water scarcity or pollution, optimizing resource allocation. Similarly, in financial analysis, spatial analysis can reveal regional economic trends, guiding investment strategies.
+
+![arcgis for power bi_source_esri](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/6fb70255-eb3b-4bbf-a038-31d5185d1c68)
+>_Esri: [ArcGIS Blog](https://www.esri.com/arcgis-blog/products/power-bi/analytics/massive-performance-improvements-just-arrived-in-arcgis-maps-for-power-bi/)_.
+
+ArcGIS for Power BI is included with Power BI and does not need to be added or installed. ArcGIS for Power BI offers two levels of access: Standard user access, which provides basic functionality, and access with an ArcGIS account, granting you access to advanced features and content from ArcGIS and your organization
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Source: 
+- [Get started with ArcGIS for Power BI](https://doc.arcgis.com/en/microsoft-365/latest/power-bi/get-started-with-arcgis-for-power-bi.htm#:~:text=You%20can%20use%20ArcGIS%20for,to%20activate%20the%20map%20visual.)
+- [Power BI and Esri ArcGIS](https://powerbi.microsoft.com/en-us/power-bi-esri-arcgis/)
