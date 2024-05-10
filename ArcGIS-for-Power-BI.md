@@ -28,7 +28,7 @@ ArcGIS for Power BI is included with Power BI and does not need to be added or i
 
 
 
-*Source: *
-_- [Get started with ArcGIS for Power BI](https://doc.arcgis.com/en/microsoft-365/latest/power-bi/get-started-with-arcgis-for-power-bi.htm#:~:text=You%20can%20use%20ArcGIS%20for,to%20activate%20the%20map%20visual.)_
+Source:
+- [Get started with ArcGIS for Power BI](https://doc.arcgis.com/en/microsoft-365/latest/power-bi/get-started-with-arcgis-for-power-bi.htm#:~:text=You%20can%20use%20ArcGIS%20for,to%20activate%20the%20map%20visual.)
 
-_- [Power BI and Esri ArcGIS](https://powerbi.microsoft.com/en-us/power-bi-esri-arcgis/)_
+- [Power BI and Esri ArcGIS](https://powerbi.microsoft.com/en-us/power-bi-esri-arcgis/)
