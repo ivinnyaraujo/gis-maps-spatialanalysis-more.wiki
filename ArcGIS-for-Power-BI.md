@@ -9,7 +9,7 @@ Spatial analysis enriches decision-making by visually mapping relevant locations
 ![arcgis for power bi_source_esri](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/6fb70255-eb3b-4bbf-a038-31d5185d1c68)
 >_Esri: [ArcGIS Blog](https://www.esri.com/arcgis-blog/products/power-bi/analytics/massive-performance-improvements-just-arrived-in-arcgis-maps-for-power-bi/)_.
 
-# General Overview
+# Basic & Advanced Capabilities
 
 ArcGIS for Power BI is included with Power BI and does not need to be added or installed. It offers two levels of access:
 * **Standard user access**: provides basic functionality, such as spatial analysis and map visualisation capabilities within Power BI, including access to ArcGIS content and demographic layers.
