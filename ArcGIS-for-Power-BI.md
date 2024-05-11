@@ -16,6 +16,12 @@ ArcGIS for Power BI is included with Power BI and does not need to be added or i
 * **Access with an ArcGIS account**: access to advanced features and content from ArcGIS and your organisation. This includes access to proprietary datasets specific to your organisation (such as asset locations or customer demographics), specialised spatial analysis tools, and additional mapping functionalities not available to standard users. Moreover, users can leverage ArcGIS's extensive library of maps, layers, and basemaps to create more customised and visually appealing visualisations.
 
 ## Standard User Access
+* Open Power BI > Visualisations > _Select ArcGIS Maps for Power Bi_
+
+* An initial view with the message _Sign In to ArcGIS_ will appear. To use ArcGIS-free functionalities, drag and drop the Latitude and Longitude information into the visualisation tab
+
+![image](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/3d0fa458-312c-4a00-a754-fa7c09699398)
+> _ArcGIS Maps for PowerBI: drang and drop Latitude and Longitude values to start using ArcGIS-free functionalities._
 
 ## Access with an ArcGIS Account
 
