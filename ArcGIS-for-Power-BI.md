@@ -44,6 +44,8 @@ ArcGIS for Power BI is included with Power BI and does not need to be added or i
 ### Add Contextual Layers From ArcGIS Living Atlas (Open Data)
 ![Add Contextual Layers From ArcGIS Living Atlas](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/79af9289-5fc0-4d8f-9769-9c2804a93bfb)
 
+> Without an ArcGIS account, users are limited in their ability to customise these contextual layers. Features like layer filters and symbology options remain unavailable.
+
 ### Buffer and Drive Time Analysis
 ![Buffer and drive time analysis](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/67ffc799-a210-4d35-9647-dbbb885ae8cd)
 
