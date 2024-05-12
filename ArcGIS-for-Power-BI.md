@@ -1,4 +1,4 @@
-In this guide, I'll walk you through the process of merging the analytical strength of ArcGIS with the data processing and visualisation capabilities of Power BI, forming a robust solution for deeper insights. This resource aims to equip you with the knowledge and skills necessary to integrate ArcGIS for Power BI into your workflows seamlessly.
+In this guide, I'll walk you through the process of merging the analytical strength of ArcGIS with the data processing and visualisation capabilities of Power BI, forming a robust solution for deeper insights. This resource aims to equip you with the fundamental knowledge and skills required to integrate ArcGIS for Power BI into your workflows seamlessly.
 
 # Advantages of Integrating ArcGIS and Power BI
 
@@ -41,11 +41,17 @@ ArcGIS for Power BI is included with Power BI and does not need to be added or i
 ### Create Clusters
 ![Clustering](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/06534941-385b-4917-93e1-338ec002e473)
 
-### Buffer and drive time analysis
+### Add Contextual Layers From ArcGIS Living Atlas (Open Data)
+![Add Contextual Layers From ArcGIS Living Atlas](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/79af9289-5fc0-4d8f-9769-9c2804a93bfb)
+
+### Buffer and Drive Time Analysis
 ![Buffer and drive time analysis](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/67ffc799-a210-4d35-9647-dbbb885ae8cd)
 
 ### Add Time Slide Bar for Spatial-Temporal Analysis
 ![Time Slide Bar](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/aa6989bc-90d5-429c-95f4-f7cbd0fff388)
+> Note that we can filter locations on the map from the slicer and graphics.
+
+### Layer Join
 
 
 ## Access with an ArcGIS Account
