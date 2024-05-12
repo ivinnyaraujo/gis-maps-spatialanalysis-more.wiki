@@ -83,3 +83,5 @@ Source:
 - [Power BI and Esri ArcGIS](https://powerbi.microsoft.com/en-us/power-bi-esri-arcgis/)
 
 - [ArcGIS Living Atlas of the World](https://livingatlas.arcgis.com/en/home/)
+
+_Disclaimer: Dummy dataset was used for training purposes only._
