@@ -4,10 +4,10 @@ In this guide, I'll walk you through the process of merging the analytical stren
 
 Combining the spatial analysis prowess of ArcGIS with the robust data analysis capabilities of Power BI yields a comprehensive analytical solution, leveraging both spatial and non-spatial data to unlock deeper insights. By integrating these two platforms, users can harness the full potential of geographic information systems (GIS) alongside advanced tabular data processing, visualisation, and big data handling. This integration enables seamless exploration, analysis, and visualization of complex datasets, empowering users to derive actionable insights from both spatial and non-spatial dimensions of their data.
 
-Spatial analysis enriches decision-making by visually mapping relevant locations, uncovering relationships, and identifying patterns, thereby facilitating informed actions. By leveraging spatial qualities in data analysis, you can pinpoint locations in relation to critical variables and overlay demographic layers like income, population, or weather - available for free with ArcGIS. Accurate mapping ensures precise spatial analysis, instilling confidence in decision-making processes. For instance, in water operations, spatial insights can aid in identifying areas prone to water scarcity or pollution, optimizing resource allocation. Similarly, in financial analysis, spatial analysis can reveal regional economic trends, guiding strategic decisions.
+Spatial analysis enriches decision-making by visually mapping relevant locations, uncovering relationships, and identifying patterns, thereby facilitating informed actions. By leveraging spatial qualities in data analysis, you can pinpoint locations in relation to critical variables and overlay demographic layers like income, population, or weather - available for free with ArcGIS. Accurate mapping ensures precise spatial analysis, instilling confidence in decision-making processes. For instance, in water operations, spatial insights can aid in identifying areas prone to water scarcity or pollution, optimising resource allocation. Similarly, in financial analysis, spatial analysis can reveal regional economic trends, guiding strategic decisions.
 
 ![arcgis for power bi_source_esri](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/6fb70255-eb3b-4bbf-a038-31d5185d1c68)
->_Esri: [ArcGIS Blog](https://www.esri.com/arcgis-blog/products/power-bi/analytics/massive-performance-improvements-just-arrived-in-arcgis-maps-for-power-bi/)_.
+>_Source: [ArcGIS Blog](https://www.esri.com/arcgis-blog/products/power-bi/analytics/massive-performance-improvements-just-arrived-in-arcgis-maps-for-power-bi/)_.
 
 # Basic & Advanced Capabilities
 
@@ -60,7 +60,8 @@ To use _Layer Join_, ensure that the ArcGIS reference layer has attributes that 
 
 Each GIS layer added to the map can have its own _Layer Join_ applied to different attributes in the tabular data. For example, if both Suburb and County layers are added to the map, and the non-spatial dataset contains values for both attributes, two separate _Layer Joins_ can be created. This enables the data to be filtered based on either suburb or county name, thus enhancing spatial analysis capabilities.
 
-
+![Layer Join](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/a82865ad-0dc8-4309-8056-980f5cd2c054)
+>_See how to create a layer join between spatial and non-spatial datasets using ArcGIS for Power BI. Know more at [ArcGIS for Microsoft 365 - Join Layers](https://doc.arcgis.com/en/microsoft-365/latest/power-bi/join-layers.htm#:~:text=to%20view%20the%20context%20menu%20and%20click%20Join%20layer.,updated%20with%20the%20new%20values.)_.
 
 
 
