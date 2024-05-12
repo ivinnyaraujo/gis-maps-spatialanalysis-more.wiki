@@ -23,6 +23,15 @@ ArcGIS for Power BI is included with Power BI and does not need to be added or i
 ![image](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/3d0fa458-312c-4a00-a754-fa7c09699398)
 > _ArcGIS Maps for PowerBI: drang and drop Latitude and Longitude values to start using ArcGIS-free functionalities._
 
+### Key Map Tools
+
+![image](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/7eebcbd4-3041-48ea-b1ad-050032db6d04)
+> Map tools details and widget configuration in Power BI.
+
+
+![image](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/5f224ccc-3919-46e8-91c6-8b00bc33426f)
+
+
 ## Access with an ArcGIS Account
 
 
