@@ -25,11 +25,12 @@ ArcGIS for Power BI is included with Power BI and does not need to be added or i
 
 ### Key Map Tools
 
-![image](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/7eebcbd4-3041-48ea-b1ad-050032db6d04)
+![image](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/63338384-4372-447d-8203-16060100b85d)
+
 > Map tools details and widget configuration in Power BI.
 
 
-![image](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/5f224ccc-3919-46e8-91c6-8b00bc33426f)
+![image](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/43a2c540-0506-4d44-b97f-1ac278400783)
 
 
 ## Access with an ArcGIS Account
