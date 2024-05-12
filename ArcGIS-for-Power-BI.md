@@ -44,6 +44,9 @@ ArcGIS for Power BI is included with Power BI and does not need to be added or i
 ### Buffer and drive time analysis
 ![Buffer and drive time analysis](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/67ffc799-a210-4d35-9647-dbbb885ae8cd)
 
+### Add Time Slide Bar for Spatial-Temporal Analysis
+![Time Slide Bar](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/aa6989bc-90d5-429c-95f4-f7cbd0fff388)
+
 
 ## Access with an ArcGIS Account
 
