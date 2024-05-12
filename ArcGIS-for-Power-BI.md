@@ -44,7 +44,7 @@ ArcGIS for Power BI is included with Power BI and does not need to be added or i
 ### Add Contextual Layers From ArcGIS Living Atlas (Open Data)
 ![Add Contextual Layers From ArcGIS Living Atlas](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/79af9289-5fc0-4d8f-9769-9c2804a93bfb)
 
-> Without an ArcGIS account, users are limited in their ability to customise these contextual layers. Features like layer filters and symbology options remain unavailable.
+_> Without an ArcGIS account, users are limited in their ability to customise these contextual layers. Features like layer filters and symbology options remain unavailable._
 
 ### Buffer and Drive Time Analysis
 ![Buffer and drive time analysis](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/67ffc799-a210-4d35-9647-dbbb885ae8cd)
@@ -54,6 +54,14 @@ ArcGIS for Power BI is included with Power BI and does not need to be added or i
 > Note that we can filter locations on the map from the slicer and graphics.
 
 ### Layer Join
+The _Layer Join_ functionality in ArcGIS for Power BI creates a link between the dataset analysed and an ArcGIS reference layer. This allows the map to interact with other visuals in the report. When you select locations on the joined reference layer on the map, other visuals on the report update automatically if they contain attribute values that match those on the reference layer. However, if there are no matches, no results will be found.
+
+To use _Layer Join_, ensure that the ArcGIS reference layer has attributes that align with the Power BI dataset. While the attribute names don't need to match exactly, they must share the same data type.
+
+Each GIS layer added to the map can have its own _Layer Join_ applied to different attributes in the tabular data. For example, if both Suburb and County layers are added to the map, and the non-spatial dataset contains values for both attributes, two separate _Layer Joins_ can be created. This enables the data to be filtered based on either suburb or county name, thus enhancing spatial analysis capabilities.
+
+
+
 
 
 ## Access with an ArcGIS Account
