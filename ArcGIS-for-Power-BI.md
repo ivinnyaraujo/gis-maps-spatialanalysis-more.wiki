@@ -12,8 +12,8 @@ Spatial analysis enriches decision-making by visually mapping relevant locations
 # Basic & Advanced Capabilities
 
 ArcGIS for Power BI is included with Power BI and does not need to be added or installed. It offers two levels of access:
-* **Standard user access**: provides basic functionality, such as spatial analysis and map visualisation capabilities within Power BI, including access to ArcGIS content and demographic layers.
-* **Access with an ArcGIS account**: access to advanced features and content from ArcGIS and your organisation. This includes access to proprietary datasets specific to your organisation (such as asset locations or customer demographics), specialised spatial analysis tools, and additional mapping functionalities not available to standard users. Moreover, users can leverage ArcGIS's extensive library of maps, layers, and basemaps to create more customised and visually appealing visualisations.
+* **Standard user access**: provides basic functionality, such as spatial analysis and map visualisation capabilities within Power BI, including access to ArcGIS content and demographic layers. _**No ArcGIS license is required.**_
+* **Access with an ArcGIS account**: access to advanced features and content from ArcGIS and your organisation. This includes access to proprietary datasets specific to your organisation (such as asset locations or customer demographics), specialised spatial analysis tools, and additional mapping functionalities not available to standard users. Moreover, users can leverage ArcGIS's extensive library of maps, layers, and basemaps to create more customised and visually appealing visualisations. _**ArcGIS license is required.**_
 
 ## Standard User Access
 * Open Power BI > Visualisations > _Select ArcGIS Maps for Power Bi_
@@ -29,8 +29,21 @@ ArcGIS for Power BI is included with Power BI and does not need to be added or i
 
 > Map tools details and widget configuration in Power BI.
 
+### Search for an Address or Place
+![Search and address or place](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/07251a0e-834a-462a-9f86-0e826b4913a7)
 
-![image](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/43a2c540-0506-4d44-b97f-1ac278400783)
+
+### Change Map Symbology
+![Change map symbology](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/b357df29-30ae-4822-b0c3-6348a50532c0)
+
+### Add Label
+![Add Label](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/690f8640-add8-4000-afc8-be0f75bda706)
+
+### Create Clusters
+![Clustering](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/06534941-385b-4917-93e1-338ec002e473)
+
+### Buffer and drive time analysis
+![Buffer and drive time analysis](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/67ffc799-a210-4d35-9647-dbbb885ae8cd)
 
 
 ## Access with an ArcGIS Account
