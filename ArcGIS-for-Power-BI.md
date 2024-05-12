@@ -1,10 +1,10 @@
-In this guide, I'll walk you through the process of merging the analytical strength of ArcGIS with the data processing and visualisation capabilities of Power BI, forming a robust solution for deeper insights. This resource aims to equip you with the fundamental knowledge and skills necessary to integrate ArcGIS for Power BI into your workflows seamlessly. By doing so, you'll unlock the complete potential of spatial analysis, empowering you to make more informed decisions.
+In this guide, I'll walk you through the process of merging the analytical strength of ArcGIS with the data processing and visualisation capabilities of Power BI, forming a robust solution for deeper insights. This resource aims to equip you with the knowledge and skills necessary to integrate ArcGIS for Power BI into your workflows seamlessly.
 
 # Advantages of Integrating ArcGIS and Power BI
 
 Combining the spatial analysis prowess of ArcGIS with the robust data analysis capabilities of Power BI yields a comprehensive analytical solution, leveraging both spatial and non-spatial data to unlock deeper insights. By integrating these two platforms, users can harness the full potential of geographic information systems (GIS) alongside advanced tabular data processing, visualisation, and big data handling. This integration enables seamless exploration, analysis, and visualization of complex datasets, empowering users to derive actionable insights from both spatial and non-spatial dimensions of their data.
 
-Spatial analysis enriches decision-making by visually mapping relevant locations, uncovering relationships, and identifying patterns, thereby facilitating informed actions. By leveraging spatial qualities in data analysis, you can pinpoint locations in relation to critical variables and overlay demographic layers like income, population, or weather - available for free with ArcGIS. Accurate mapping ensures precise spatial analysis, instilling confidence in decision-making processes. For instance, in water operations, spatial insights can aid in identifying areas prone to water scarcity or pollution, optimizing resource allocation. Similarly, in financial analysis, spatial analysis can reveal regional economic trends, guiding investment strategies.
+Spatial analysis enriches decision-making by visually mapping relevant locations, uncovering relationships, and identifying patterns, thereby facilitating informed actions. By leveraging spatial qualities in data analysis, you can pinpoint locations in relation to critical variables and overlay demographic layers like income, population, or weather - available for free with ArcGIS. Accurate mapping ensures precise spatial analysis, instilling confidence in decision-making processes. For instance, in water operations, spatial insights can aid in identifying areas prone to water scarcity or pollution, optimizing resource allocation. Similarly, in financial analysis, spatial analysis can reveal regional economic trends, guiding strategic decisions.
 
 ![arcgis for power bi_source_esri](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/6fb70255-eb3b-4bbf-a038-31d5185d1c68)
 >_Esri: [ArcGIS Blog](https://www.esri.com/arcgis-blog/products/power-bi/analytics/massive-performance-improvements-just-arrived-in-arcgis-maps-for-power-bi/)_.
@@ -13,7 +13,7 @@ Spatial analysis enriches decision-making by visually mapping relevant locations
 
 ArcGIS for Power BI is included with Power BI and does not need to be added or installed. It offers two levels of access:
 * **Standard user access**: provides basic functionality, such as spatial analysis and map visualisation capabilities within Power BI, including access to ArcGIS content and demographic layers. _**No ArcGIS license is required.**_
-* **Access with an ArcGIS account**: access to advanced features and content from ArcGIS and your organisation. This includes access to proprietary datasets specific to your organisation (such as asset locations or customer demographics), specialised spatial analysis tools, and additional mapping functionalities not available to standard users. Moreover, users can leverage ArcGIS's extensive library of maps, layers, and basemaps to create more customised and visually appealing visualisations. _**ArcGIS license is required.**_
+* **Access with an ArcGIS account**: access to advanced features and content from ArcGIS and your organisation. This includes access to proprietary datasets specific to your organisation (such as asset locations or customer demographics), specialised spatial analysis tools, and additional mapping functionalities unavailable to standard users. Moreover, users can leverage ArcGIS's extensive library of maps, layers, and basemaps to create more customised and visually appealing visualisations. _**ArcGIS license is required.**_
 
 ## Standard User Access
 * Open Power BI > Visualisations > _Select ArcGIS Maps for Power Bi_
@@ -21,7 +21,7 @@ ArcGIS for Power BI is included with Power BI and does not need to be added or i
 * An initial view with the message _Sign In to ArcGIS_ will appear. To use ArcGIS-free functionalities, drag and drop the Latitude and Longitude information into the visualisation tab
 
 ![image](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/3d0fa458-312c-4a00-a754-fa7c09699398)
-> _ArcGIS Maps for PowerBI: drang and drop Latitude and Longitude values to start using ArcGIS-free functionalities._
+> _ArcGIS Maps for PowerBI: drag and drop Latitude and Longitude values to start using ArcGIS-free functionalities._
 
 ### Key Map Tools
 
@@ -31,7 +31,6 @@ ArcGIS for Power BI is included with Power BI and does not need to be added or i
 
 ### Search for an Address or Place
 ![Search and address or place](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/07251a0e-834a-462a-9f86-0e826b4913a7)
-
 
 ### Change Map Symbology
 ![Change map symbology](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/b357df29-30ae-4822-b0c3-6348a50532c0)
