@@ -53,7 +53,7 @@ _> Without an ArcGIS account, users are limited in their ability to customise th
 ![Time Slide Bar](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/aa6989bc-90d5-429c-95f4-f7cbd0fff388)
 > Note that we can filter locations on the map from the slicer and graphics.
 
-### Layer Join
+### Layer Join - Link Between Spatial and Non-Spatial Datasets
 The _Layer Join_ functionality in ArcGIS for Power BI creates a link between the dataset analysed and an ArcGIS reference layer. This allows the map to interact with other visuals in the report. When you select locations on the joined reference layer on the map, other visuals on the report update automatically if they contain attribute values that match those on the reference layer. However, if there are no matches, no results will be found.
 
 To use _Layer Join_, ensure that the ArcGIS reference layer has attributes that align with the Power BI dataset. While the attribute names don't need to match exactly, they must share the same data type.
