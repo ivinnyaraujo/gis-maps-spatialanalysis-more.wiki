@@ -44,14 +44,14 @@ ArcGIS for Power BI is included with Power BI and does not need to be added or i
 ### Add Contextual Layers From ArcGIS Living Atlas (Open Data)
 ![Add Contextual Layers From ArcGIS Living Atlas](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/79af9289-5fc0-4d8f-9769-9c2804a93bfb)
 
-_> Without an ArcGIS account, users are limited in their ability to customise these contextual layers. Features like layer filters and symbology options remain unavailable._
+> _Without an ArcGIS account, users are limited in their ability to customise these contextual layers. Features like layer filters and symbology options remain unavailable_.
 
 ### Buffer and Drive Time Analysis
 ![Buffer and drive time analysis](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/67ffc799-a210-4d35-9647-dbbb885ae8cd)
 
 ### Add Time Slide Bar for Spatial-Temporal Analysis
 ![Time Slide Bar](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/aa6989bc-90d5-429c-95f4-f7cbd0fff388)
-> Note that we can filter locations on the map from the slicer and graphics.
+> _Note that we can filter locations on the map from Power BI visuals_.
 
 ### Layer Join - Link Between Spatial and Non-Spatial Datasets
 The _Layer Join_ functionality in ArcGIS for Power BI creates a link between the dataset analysed and an ArcGIS reference layer. This allows the map to interact with other visuals in the report. When you select locations on the joined reference layer on the map, other visuals on the report update automatically if they contain attribute values that match those on the reference layer. However, if there are no matches, no results will be found.
