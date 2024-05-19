@@ -38,6 +38,9 @@ ArcGIS for Power BI is included with Power BI and does not need to be added or i
 ### Add Label
 ![Add Label](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/690f8640-add8-4000-afc8-be0f75bda706)
 
+### Add Attributes to Map Pop-Ups
+![Add Attributes to Map Pop-Ups](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/c0e81f9b-f56e-45ca-b3ac-05a4ab0e793f)
+
 ### Create Clusters
 ![Clustering](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/06534941-385b-4917-93e1-338ec002e473)
 
