@@ -1,5 +1,6 @@
 In this guide, I'll walk you through the process of merging the analytical strength of ArcGIS with the data processing and visualisation capabilities of Power BI, forming a robust solution for deeper insights. This resource aims to equip you with the fundamental knowledge and skills required to integrate ArcGIS for Power BI into your workflows seamlessly.
 
+
 # Advantages of Integrating ArcGIS and Power BI
 
 Combining the spatial analysis prowess of ArcGIS with the robust data analysis capabilities of Power BI yields a comprehensive analytical solution, leveraging both spatial and non-spatial data to unlock deeper insights. By integrating these two platforms, users can harness the full potential of geographic information systems (GIS) alongside advanced tabular data processing, visualisation, and big data handling. This integration enables seamless exploration, analysis, and visualization of complex datasets, empowering users to derive actionable insights from both spatial and non-spatial dimensions of their data.
