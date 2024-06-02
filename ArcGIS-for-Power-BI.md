@@ -86,6 +86,10 @@ Leveraging your ArcGIS account in Power BI provides access to advanced features 
 > _Login to ArcGIS Online or Enterprise to unlock the advanced features of ArcGIS for Power BI_.
 
 
+![image](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/d90fe73e-6ead-4548-b85b-fa4e58ac8cbb)
+> _Advanced Buffer/Drive time options when using ArcGIS Login_.
+
+
 ### Sharing ArcGIS-Integrated Power BI Dashboards within Your Organisation
 
 When you publish a Power BI dashboard containing an ArcGIS for Power BI map to Power BI Service and share it with your whole organisation, the map resources will generally be available to users within your organisation, provided the following conditions are met:
