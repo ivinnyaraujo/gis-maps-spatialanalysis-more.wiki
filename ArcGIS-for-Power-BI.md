@@ -1,5 +1,6 @@
 In this guide, I'll walk you through the process of merging the analytical strength of ArcGIS with the data processing and visualisation capabilities of Power BI, forming a robust solution for deeper insights. This resource aims to equip you with the fundamental knowledge and skills required to integrate ArcGIS for Power BI into your workflows seamlessly.
 
+>_Disclaimer: Dummy dataset was used for training purposes only._
 
 # Advantages of Integrating ArcGIS and Power BI
 
@@ -157,5 +158,3 @@ By following these steps, you can ensure that your Power BI dashboard, including
 - [Sharing reports in Power BI using ArcGIS for Power BI](https://www.esri.com/arcgis-blog/products/power-bi/sharing-collaboration/sharing-reports-in-power-bi-using-arcgis-for-power-bi/)
 
 - [No location? No problem! Join layers in ArcGIS for Power BI](https://www.esri.com/arcgis-blog/products/power-bi/data-management/no-location-no-problem-join-layers-in-arcgis-for-power-bi/)
-
-_Disclaimer: Dummy dataset was used for training purposes only._
