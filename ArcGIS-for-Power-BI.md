@@ -155,4 +155,6 @@ By following these steps, you can ensure that your Power BI dashboard, including
 
 - [Sharing reports in Power BI using ArcGIS for Power BI](https://www.esri.com/arcgis-blog/products/power-bi/sharing-collaboration/sharing-reports-in-power-bi-using-arcgis-for-power-bi/)
 
+- [No location? No problem! Join layers in ArcGIS for Power BI](https://www.esri.com/arcgis-blog/products/power-bi/data-management/no-location-no-problem-join-layers-in-arcgis-for-power-bi/)
+
 _Disclaimer: Dummy dataset was used for training purposes only._
