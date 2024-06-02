@@ -70,6 +70,35 @@ Each GIS layer added to the map can have its own _Layer Join_ applied to differe
 
 ## Access with an ArcGIS Account
 
+Leveraging your ArcGIS account in Power BI provides access to advanced features and capabilities that elevate your data visualisations and spatial analytics. Here is what you can achieve:
+
+* **Access Premium Basemaps**: Utilise high-quality basemaps, including imagery, streets, and topographic maps, to enhance the context of your spatial data.
+
+* **Use Private Data**: Incorporate private or proprietary data hosted in your ArcGIS Online or ArcGIS Enterprise account directly into your Power BI reports.
+
+* **Perform Advanced Spatial Analysis**: Execute sophisticated spatial analyses like drive-time areas, routing, and spatial joins to derive deeper insights from your data.
+
+* **Publish and Share Maps Securely**: Share interactive maps and insights securely within your organisation, adhering to your data governance and security policies.
+
+* **Customisation and Styling**: Apply custom styles and symbology to your maps to match your organisation's branding and visualisation standards.
+
+![image](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/c86cadc6-62d1-4a45-89a7-f66dd8dfbf49)
+> _Login to ArcGIS Online or Enterprise to unlock the advanced features of ArcGIS for Power BI_.
+
+
+### Sharing ArcGIS-Integrated Power BI Dashboards within Your Organisation
+
+When you publish a Power BI dashboard containing an ArcGIS for Power BI map to Power BI Service and share it with your whole organisation, the map resources will generally be available to users within your organisation, provided the following conditions are met:
+
+* **ArcGIS Layer Sharing**: The layers used in the ArcGIS map must be shared with your whole organisation in ArcGIS Online or ArcGIS Enterprise. Ensure that the sharing settings for these layers allow access to everyone in your organisation.
+
+* **Power BI Pro Licence**: Both you (the publisher) and the users accessing the dashboard must have a Power BI Pro licence, or the workspace must be in a Power BI Premium capacity.
+
+* **ArcGIS Login**: Users will need to log in to ArcGIS for Power BI using their ArcGIS organisational accounts to access the map layers shared within your organisation. Inform users that they need to log in to ArcGIS for Power BI with their organisational ArcGIS accounts to view the shared layers. If the layers are shared publicly, users won't need to log in.
+
+* **Data Permissions**: Ensure that all underlying data sources used in the dashboard, including the ArcGIS map, have the appropriate permissions set so that users can access them without additional barriers.
+
+By following these steps, you can ensure that your Power BI dashboard, including the ArcGIS for Power BI map with layers shared with your whole organisation, will be accessible to users when published to Power BI Service.
 
 
 
@@ -79,9 +108,7 @@ Each GIS layer added to the map can have its own _Layer Join_ applied to differe
 
 
 
-
-
-Source:
+## Source
 - [Get started with ArcGIS for Power BI](https://doc.arcgis.com/en/microsoft-365/latest/power-bi/get-started-with-arcgis-for-power-bi.htm#:~:text=You%20can%20use%20ArcGIS%20for,to%20activate%20the%20map%20visual.)
 
 - [Power BI and Esri ArcGIS](https://powerbi.microsoft.com/en-us/power-bi-esri-arcgis/)
