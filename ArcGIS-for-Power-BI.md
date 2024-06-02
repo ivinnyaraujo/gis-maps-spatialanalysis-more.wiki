@@ -89,6 +89,16 @@ Leveraging your ArcGIS account in Power BI provides access to advanced features 
 ![image](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/d90fe73e-6ead-4548-b85b-fa4e58ac8cbb)
 > _Advanced Buffer/Drive time options when using ArcGIS Login_.
 
+### Allow Power BI to Connect to Your ArcGIS Portal
+
+To securely enable Power BI to connect to your ArcGIS Enterprise portal, administrators need to adjust the Allow Origins settings. This configuration allows organisation members to sign in to ArcGIS Enterprise from the Power BI service by permitting specific domains, such as Power BI, to interact with your ArcGIS Portal. This approach helps mitigate the risk of malicious commands from unknown applications.
+
+To configure your ArcGIS Enterprise portal, navigate to your ArcGIS Enterprise portal's security settings to authorise the appropriate list of origins to configure ArcGIS for Power BI. This ensures that Power BI can securely log in and interact with your ArcGIS Enterprise, facilitating seamless data integration.
+
+For full details, see:
+
+* [Configure ArcGIS for Power BI](https://doc.arcgis.com/en/microsoft-365/latest/power-bi/configure.htm)
+* [Restrict Cross-Domain Requests to Your Portal](https://enterprise.arcgis.com/en/portal/11.2/administer/windows/restrict-cross-domain-requests-to-your-portal.htm)
 
 ### Sharing ArcGIS-Integrated Power BI Dashboards within Your Organisation
 
