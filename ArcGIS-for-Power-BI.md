@@ -104,6 +104,16 @@ When you publish a Power BI dashboard containing an ArcGIS for Power BI map to P
 
 By following these steps, you can ensure that your Power BI dashboard, including the ArcGIS for Power BI map with layers shared with your whole organisation, will be accessible to users when published to Power BI Service.
 
+### Steps to Reauthenticate ArcGIS for Power BI and Switch Between ArcGIS Online and Enterprise
+
+* **Add a New Page**: Add a new page to your Power BI report.
+* **Insert ArcGIS for Power BI Visual**: On the new page, insert the ArcGIS for Power BI visual.
+* **Sign In**: Sign in with your ArcGIS credentials.
+* **Switch Back to Original Report Page**: After signing in, switch back to your original report page. Your credentials should be carried over.
+* **Check Profile**: Verify your account information in the profile. It should now be updated, and you should be able to see Enterprise content.
+* **Account Information**: Note that the profile only displays account information.
+* **Sign In or Switch Accounts**: To sign in or switch accounts, you will need to use a new ArcGIS for Power BI visual.
+
 
 
 
@@ -118,5 +128,9 @@ By following these steps, you can ensure that your Power BI dashboard, including
 - [Power BI and Esri ArcGIS](https://powerbi.microsoft.com/en-us/power-bi-esri-arcgis/)
 
 - [ArcGIS Living Atlas of the World](https://livingatlas.arcgis.com/en/home/)
+
+- [Sign in to an ArcGIS account](https://doc.arcgis.com/en/microsoft-365/latest/get-started/sign-in.htm)
+
+- [Configure ArcGIS for Power BI](https://doc.arcgis.com/en/microsoft-365/latest/power-bi/configure.htm)
 
 _Disclaimer: Dummy dataset was used for training purposes only._
