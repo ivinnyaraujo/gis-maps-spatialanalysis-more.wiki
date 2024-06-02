@@ -89,6 +89,14 @@ Leveraging your ArcGIS account in Power BI provides access to advanced features 
 ![image](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/d90fe73e-6ead-4548-b85b-fa4e58ac8cbb)
 > _Advanced Buffer/Drive time options when using ArcGIS Login_.
 
+
+To incorporate ArcGIS content into your dashboard, the dashboard creator must have an ArcGIS creator account with the appropriate role. However, once the dashboard is published to Power BI Services, users can access resources using their organisation email. Power BI dashboard users will encounter the following message:
+
+![image](https://github.com/ivinnyaraujo/maps-spatialanalysis-remotesensing-dataanalytics-powerbi-more/assets/93143603/0855e5b9-666e-451e-84dd-f0a75ec82779)
+
+Select 'Connect to ArcGIS' > Choose 'Organization Login' > Enter your organizational email > Access resources shared with you.
+
+
 ### Allow Power BI to Connect to Your ArcGIS Portal
 
 To securely enable Power BI to connect to your ArcGIS Enterprise portal, administrators need to adjust the Allow Origins settings. This configuration allows organisation members to sign in to ArcGIS Enterprise from the Power BI service by permitting specific domains, such as Power BI, to interact with your ArcGIS Portal. This approach helps mitigate the risk of malicious commands from unknown applications.
