@@ -117,7 +117,21 @@ If the fields are known, a select list can be created, generating a horizontal, 
 
 * This solution integrates _Field Maps_ and _Survey123_, by giving the contextual map view but also enabling users to open the survey from the layer pop-up in Field Maps.
 
-![field maps and survey123](https://github.com/ivinnyaraujo/ArcGIS-Field-Apps-Survey123-Field-Maps-and-More-/assets/93143603/683ea65c-8406-4645-a9af-17394ae635f9)
+```
+https://survey123.arcgis.app?itemID=<formID>
+  &field:asset_id={assetid}
+  &field:client_ref={clientref}
+  &field:service_status={status}
+  &field:site_name={sitename}
+  &field:site_address={address}
+  &callback=https://fieldmaps.arcgis.app
+```
+
+* The URL acts as a “translator,” passing values from the layer into the survey form automatically.
+  * The left side e.g. `field:asset_id` is the Survey123 field name.
+  * The right side inside { } e.g. `{assetid}` is the Field Maps layer attribute.
+* `itemID` → the ID of the Survey123 form
+* `callback` → ensures the user returns to Field Maps after completing the survey
 
 ## Create Email Notifications For Submitted Answers From Survey123 Using FME Flow
 * Generate a webhook in FME Flow and then insert the webhook URL into the Survey123 form
