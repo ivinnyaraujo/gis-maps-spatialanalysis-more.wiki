@@ -1,7 +1,7 @@
 Survey123 is a simple and intuitive form-centric field app. A new survey can be created in either Survey123 Web or Survey123 Connect. While Survey123 Web is very user-friendly for beginners, it does not contain all the capabilities of Survey123 Connect, such as the barcode reader.
 This article will focus on Survey123 Connect, demonstrating a summary of its major capabilities. Its aim is to help novice users.
 
-Click [here](https://github.com/ivinnyaraujo/ArcGIS-Field-Apps-Survey123-Field-Maps-and-More-/blob/afe3c525d36cde71bcf2a0e9e09b98e839476c1d/survey123_template_workflow.xlsx) to download the template form used for this article.
+Click [here](https://raw.githubusercontent.com/ivinnyaraujo/gis-maps-spatialanalysis-more/refs/heads/main/survey123_template_workflow.xlsx) to download the template form used for this article.
 
 ## Basic Info to Design Questions
 The fields _type_, _name_,_label_, and _hint_ are essential to design questions.
