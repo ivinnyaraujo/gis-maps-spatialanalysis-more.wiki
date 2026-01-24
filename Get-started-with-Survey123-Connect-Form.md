@@ -151,3 +151,4 @@ Additional resources:
 * [Pulling data from geopoint questions](https://community.esri.com/t5/arcgis-survey123-blog/pulling-data-from-geopoint-questions/ba-p/896838)
 * [Geopoints](https://doc.arcgis.com/en/survey123/desktop/create-surveys/geopoints.htm)
 * [Survey123 Formulas](https://doc.arcgis.com/en/survey123/desktop/create-surveys/xlsformformulas.htm)
+* [Survey123 Choice Filters](https://community.esri.com/t5/arcgis-survey123-blog/survey123-tricks-of-the-trade-choice-filters/ba-p/894046)
